@@ -31,6 +31,8 @@ device.
 - **Accounts:** username, email and password, with 30-day sessions. Edit your display name and
   avatar, or delete your account.
 - **Themes:** seven brand colour swatches and a light, dark or time-based mode.
+- **Liquid glass:** the web app's sidebar, floating controls and windows, with a High and Low graphics
+  setting in the Theme window (`docs/liquid-glass-spec.md`).
 - **Sync between devices:** boards and theme copied straight from one device to another over
   WebRTC, with a code or QR code.
 - **Report a bug:** from the edge tray, in the site and the apps. What went wrong, a way to reach
